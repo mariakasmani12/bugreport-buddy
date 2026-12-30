@@ -1,0 +1,9 @@
+.env
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+*.pyc
+# Personal preparation notes
+VIDEO_SCRIPT.md
+VIVA_NOTES.md
+.claude/
